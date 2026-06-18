@@ -1,0 +1,6 @@
+{
+  "name": "Thirukkural Companion",
+  "description": "An interactive digital companion to explore the 1,330 couplets of Thirukkural with correct chapters (Athigarams), numerical and topical search, and detailed explanation metrics in Tamil, English, and other languages powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
